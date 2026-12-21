@@ -29,10 +29,7 @@ def render_results(prices: pd.DataFrame, missing: dict[str, int]):
     relative = metrics["relative_performance_pp"].iloc[-1]
     base_100 = metrics["base_100"]
 
-    cards = [
-        kpi_card(NAMES[ticker], f"{cumulative[ticker]:+.2%}")
-        for ticker in NAMES
-    ]
+    cards = [kpi_card(NAMES[ticker], f"{cumulative[ticker]:+.2%}") for ticker in NAMES]
 
     cards += [
         kpi_card(
@@ -61,10 +58,7 @@ def render_results(prices: pd.DataFrame, missing: dict[str, int]):
     )
 
     return [
-        html.P(
-            f"Period: {prices.index[0]:%Y-%m-%d} "
-            f"to {prices.index[-1]:%Y-%m-%d} | Daily data"
-        ),
+        html.P(f"Period: {prices.index[0]:%Y-%m-%d} to {prices.index[-1]:%Y-%m-%d} | Daily data"),
         html.Div(
             cards,
             style={
@@ -74,9 +68,7 @@ def render_results(prices: pd.DataFrame, missing: dict[str, int]):
             },
         ),
         dcc.Graph(figure=figure),
-        html.P(
-            f"Missing observations excluded: {sum(missing.values())}"
-        ),
+        html.P(f"Missing observations excluded: {sum(missing.values())}"),
         html.P(
             "Source: Yahoo Finance. Stocks use adjusted closing prices. "
             "Relative performance is measured in percentage points."
