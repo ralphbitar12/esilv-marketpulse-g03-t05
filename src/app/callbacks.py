@@ -1,5 +1,6 @@
 import pandas as pd
 from dash import Input, Output, html
+
 from src.app.layout import render_results
 
 PERIOD_MONTHS = {"1m": 1, "3m": 3, "6m": 6, "1y": 12}

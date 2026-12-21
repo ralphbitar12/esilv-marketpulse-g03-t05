@@ -1,4 +1,5 @@
 from dash import Dash, dcc, html
+
 from src.app.callbacks import period_content, register_callbacks
 from src.data.fetch import fetch_prices
 from src.data.normalize import normalize_prices

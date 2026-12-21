@@ -35,10 +35,7 @@ def calculate_metrics(
     base_100 = prices / prices.iloc[0] * 100
 
     relative_performance = (
-        cumulative_returns.drop(columns=benchmark).sub(
-            cumulative_returns[benchmark], axis=0
-        )
-        * 100
+        cumulative_returns.drop(columns=benchmark).sub(cumulative_returns[benchmark], axis=0) * 100
     )
 
     return {
