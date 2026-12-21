@@ -43,7 +43,7 @@ bash scripts/run.sh
 ```powershell
 git clone https://github.com/ralphbitar12/esilv-marketpulse-g03-t05.git
 cd esilv-marketpulse-g03-t05
-py -3.12 -m venv .venv
+python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 ## Launch on Windows
@@ -85,3 +85,4 @@ The three financial series are aligned on common trading dates.
 - Offline testing fixtures contain synthetic prices.
 ## Project specifications
 See [PROJECT_SCOPE.md](docs/PROJECT_SCOPE.md).
+
