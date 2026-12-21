@@ -82,3 +82,30 @@ https://github.com/ralphbitar12/esilv-marketpulse-g03-t05/issues
 
 Installation, launch and test commands will be documented
 in the README.
+## Detailed dashboard design
+### Header
+- Application name: MarketPulse
+- Benchmark: NASDAQ Composite
+- Instrument A: Microsoft
+- Instrument B: NVIDIA
+### Interactive controls
+- Analysis period selector
+- Available periods: 1 month, 3 months, 6 months and 1 year
+### Financial KPI cards
+- Microsoft cumulative return
+- NVIDIA cumulative return
+- NASDAQ Composite cumulative return
+- Microsoft relative performance
+- NVIDIA relative performance
+### Main chart
+An interactive line chart displaying the normalized base-100
+performance of all three financial series.
+### Error handling
+Display a clear message when financial data is missing,
+unavailable or insufficient.
+### Data integration
+The dashboard receives an aligned pandas DataFrame with
+a chronological date index and the following columns:
+- ^IXIC
+- MSFT
+- NVDA
