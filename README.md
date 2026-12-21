@@ -86,3 +86,7 @@ The three financial series are aligned on common trading dates.
 ## Project specifications
 See [PROJECT_SCOPE.md](docs/PROJECT_SCOPE.md).
 
+
+## Delivery evidence
+
+See [DELIVERY.md](docs/DELIVERY.md).
